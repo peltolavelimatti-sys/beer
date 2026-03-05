@@ -1,0 +1,3565 @@
+[
+  {
+    "name": "Crisp Radler Sitrus alkoholiton olut 0% tölkki 0,33L",
+    "brand": "Crisp",
+    "price_eur": 1.49,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.06
+  },
+  {
+    "name": "6-pack Crisp Lager alkoholiton olut 0 % tölkki 0,33 L",
+    "brand": "Crisp",
+    "price_eur": 4.99,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.07
+  },
+  {
+    "name": "KOFF Lager olut 4,5 % tölkki 0,5 L",
+    "brand": "KOFF",
+    "price_eur": 2.4,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.5
+  },
+  {
+    "name": "OLVI Tuplapukki 8,0 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "Koff Stallion Lager olut 7,2 til-% tölkki 0,5 L",
+    "brand": "Koff",
+    "price_eur": 3.27,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.24
+  },
+  {
+    "name": "Peroni Nastro Azzurro alkoholiton olut 0,0% 33cl plo",
+    "brand": "Peroni",
+    "price_eur": 1.88,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.39
+  },
+  {
+    "name": "Crisp Hoppy Lager alkoholiton olut 0,0 % tölkki 0,33 L",
+    "brand": "Crisp",
+    "price_eur": 1.44,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.91
+  },
+  {
+    "name": "Crisp Radler Mango-Passion alkoholiton olut 0% 33cl tlk",
+    "brand": "Crisp",
+    "price_eur": 1.49,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.06
+  },
+  {
+    "name": "Crisp  alkoholiton IPA olut 0,5 % tölkki 0,33 L",
+    "brand": "Crisp",
+    "price_eur": 1.44,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.91
+  },
+  {
+    "name": "Koff Perinnekalja olut 2,2 % muovipullo 1,25 L",
+    "brand": "Koff",
+    "price_eur": 4.0,
+    "volume_ml": 1250.0,
+    "price_per_liter": 2.88
+  },
+  {
+    "name": "OLVI Export 5,2 % olut 0,33 l tlk",
+    "brand": "OLVI",
+    "price_eur": 1.89,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.27
+  },
+  {
+    "name": "Coop alkoholiton lager 0,0% olut 6x0,33l tlk",
+    "brand": "Coop",
+    "price_eur": 3.54,
+    "volume_ml": 1980.0,
+    "price_per_liter": 1.33
+  },
+  {
+    "name": "Karhu Lager olut 8,0 til-% tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.78,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.26
+  },
+  {
+    "name": "Crisp Radler Ananas alkoholiton olut 0% 33cl tlk",
+    "brand": "Crisp",
+    "price_eur": 1.49,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.06
+  },
+  {
+    "name": "Lahden Erikois Strong 7% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.47,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.64
+  },
+  {
+    "name": "24 x Sandels 4,7 % olut 0,33 l tlk salkku",
+    "brand": "x",
+    "price_eur": 31.68,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.55
+  },
+  {
+    "name": "Marsalkka Lager 4,6% olut 0,568l tölkki",
+    "brand": "Marsalkka",
+    "price_eur": 2.8,
+    "volume_ml": 568.0,
+    "price_per_liter": 4.67
+  },
+  {
+    "name": "Corona Cero 0.0% non-alcoholic beer 0.33l",
+    "brand": "Corona",
+    "price_eur": 1.78,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.09
+  },
+  {
+    "name": "Crisp Lager alkoholiton olut 0 % tölkki 0,33 L",
+    "brand": "Crisp",
+    "price_eur": 1.24,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.3
+  },
+  {
+    "name": "Estrella Damm N.A. 0,0% 0,33l alkoholiton oluttölkki",
+    "brand": "Estrella",
+    "price_eur": 1.29,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.45
+  },
+  {
+    "name": "6 x A. Le Coq Premium Export 5,2% 0,33 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 10.5,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.85
+  },
+  {
+    "name": "8 x A. Le Coq Premium 4,5% olut 0,33 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 11.52,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.91
+  },
+  {
+    "name": "Karjala IVB olut 8% 0,5 l",
+    "brand": "Karjala",
+    "price_eur": 3.48,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.66
+  },
+  {
+    "name": "1664 Blanc alkoholiton olut 0,0% lasipullo 0,33 L",
+    "brand": "Blanc",
+    "price_eur": 2.04,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.88
+  },
+  {
+    "name": "Kotimaista NEIPA olut 5,0 % 0,5l tlk",
+    "brand": "Kotimaista",
+    "price_eur": 2.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.68
+  },
+  {
+    "name": "A. Le Coq Bohemian lager 0,0 % 0,5 l tlk",
+    "brand": "A.",
+    "price_eur": 1.64,
+    "volume_ml": 500.0,
+    "price_per_liter": 2.98
+  },
+  {
+    "name": "Coop Lager olut 4,3 % tölkki 0,5 l",
+    "brand": "Coop",
+    "price_eur": 2.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.7
+  },
+  {
+    "name": "Kotimaista Tumma Lager 4,5% 0,5L olut",
+    "brand": "Kotimaista",
+    "price_eur": 2.29,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.28
+  },
+  {
+    "name": "Keisari Strong Lager 6,3 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 3.25,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.2
+  },
+  {
+    "name": "6-pack Karhu Lager olut 4,6% tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 15.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.7
+  },
+  {
+    "name": "Coop Lager olut 4,2  til-% tölkki 0,33 L",
+    "brand": "Coop",
+    "price_eur": 1.03,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.67
+  },
+  {
+    "name": "6 x Lapin Kulta alkoholiton olut 0,0% 0,33 l",
+    "brand": "x",
+    "price_eur": 6.27,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.71
+  },
+  {
+    "name": "Aura Bock olut 6,5% 0,5 l",
+    "brand": "Aura",
+    "price_eur": 3.59,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.88
+  },
+  {
+    "name": "Asahi Super Dry 5,0% 33cl plo",
+    "brand": "Asahi",
+    "price_eur": 2.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.48
+  },
+  {
+    "name": "Brooklyn Stonewall Inn IPA olut 4,6 % tölkki 0,50 L",
+    "brand": "Brooklyn",
+    "price_eur": 3.91,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.52
+  },
+  {
+    "name": "Kotimaista täysmallaslager 4,5% 8x0,33l tlk",
+    "brand": "Kotimaista",
+    "price_eur": 10.56,
+    "volume_ml": 2640.0,
+    "price_per_liter": 3.55
+  },
+  {
+    "name": "Krusovice Imperial olut 5% 0,5 l",
+    "brand": "Krusovice",
+    "price_eur": 3.71,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.12
+  },
+  {
+    "name": "Karhu Tumma Lager olut 2,8 til-% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 1.35,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.64
+  },
+  {
+    "name": "Sandels 7,5 % olut 0,33 l tlk",
+    "brand": "Sandels",
+    "price_eur": 2.67,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.64
+  },
+  {
+    "name": "Staropramen Premium Lager olut 5  til-% tölkki 0,5 L",
+    "brand": "Staropramen",
+    "price_eur": 3.47,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.64
+  },
+  {
+    "name": "Laitilan Kukko Pils 4,5 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Heineken 0,0% alkoholiton olut 0,33 l",
+    "brand": "Heineken",
+    "price_eur": 1.88,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.39
+  },
+  {
+    "name": "Sandels 7,5 % 0,5 l tlk",
+    "brand": "Sandels",
+    "price_eur": 4.07,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.84
+  },
+  {
+    "name": "Ukko-Pekka kotikaljan makuinen hiilihapollinen juoma 1,5 l",
+    "brand": "Ukko-Pekka",
+    "price_eur": 3.44,
+    "volume_ml": 1500.0,
+    "price_per_liter": 2.03
+  },
+  {
+    "name": "Tuoppi Kotikalja gluteeniton 0,75 L",
+    "brand": "Tuoppi",
+    "price_eur": 3.58,
+    "volume_ml": 750.0,
+    "price_per_liter": 4.51
+  },
+  {
+    "name": "A. Le Coq Imperial Extra Double Stout 7 til-% 40cl",
+    "brand": "A.",
+    "price_eur": 4.01,
+    "volume_ml": 400.0,
+    "price_per_liter": 9.77
+  },
+  {
+    "name": "Stadin Panimo Oy Stadin American Pale Ale 5,3% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 3.55,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.73
+  },
+  {
+    "name": "Koff Lime Lager olut 4,4 % lasipullo 0,33 L",
+    "brand": "Koff",
+    "price_eur": 2.3,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.67
+  },
+  {
+    "name": "Sandels Juhlaolut Suodattamaton 5,3 % 0,5 l tlk",
+    "brand": "Sandels",
+    "price_eur": 3.61,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.92
+  },
+  {
+    "name": "Lahden Erikois Twist Mango olut 5% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.68
+  },
+  {
+    "name": "Stella Artois Premium Lager 5,0% 0,50l",
+    "brand": "Stella",
+    "price_eur": 3.52,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.74
+  },
+  {
+    "name": "Bohemia Prezident Lager Olut 6% 50cl tölkki",
+    "brand": "Bohemia",
+    "price_eur": 3.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.82
+  },
+  {
+    "name": "KOFF Porter olut 7,2  til-% lasipullo 0,33 L",
+    "brand": "KOFF",
+    "price_eur": 3.41,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.03
+  },
+  {
+    "name": "Peroni Nastro Azzurro Gluten Free 5,1 til-% 33cl plo",
+    "brand": "Peroni",
+    "price_eur": 3.26,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.58
+  },
+  {
+    "name": "Chernigivske lager 0,5L 4,6% tlk",
+    "brand": "Chernigivske",
+    "price_eur": 3.1,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.9
+  },
+  {
+    "name": "Laitilan Kukko Vahva Tumma Lager 5,5 til-% 0,33L olut",
+    "brand": "Laitilan",
+    "price_eur": 1.99,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.58
+  },
+  {
+    "name": "Ginger Joe 0% 33cl alkoholiton juomasekoitus",
+    "brand": "Ginger",
+    "price_eur": 2.34,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.79
+  },
+  {
+    "name": "Crisp Pale Ale alkoholiton olut 0 % tölkki 0,33 L",
+    "brand": "Crisp",
+    "price_eur": 1.38,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.73
+  },
+  {
+    "name": "Karhu Juicy IPA olut 4,6 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.27,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.24
+  },
+  {
+    "name": "Aura olut 5,2% 0,5 l",
+    "brand": "Aura",
+    "price_eur": 3.31,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.32
+  },
+  {
+    "name": "Stallhagen Honungsöl 4,7% olut 0,5l",
+    "brand": "Stallhagen",
+    "price_eur": 3.69,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.08
+  },
+  {
+    "name": "Korven Kutsu Imperial Red Lager",
+    "brand": "Korven",
+    "price_eur": 4.85,
+    "volume_ml": null,
+    "price_per_liter": 10.68
+  },
+  {
+    "name": "Singha lager 0,49l tölkki 5,0%",
+    "brand": "Singha",
+    "price_eur": 3.4,
+    "volume_ml": 490.0,
+    "price_per_liter": 6.63
+  },
+  {
+    "name": "Warsteiner Premium Fresh alkoholiton olut 0,0% 0,33 l plo",
+    "brand": "Warsteiner",
+    "price_eur": 1.88,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.39
+  },
+  {
+    "name": "Laitilan Kukko Lager 4,5 til-% 0,33L olut",
+    "brand": "Laitilan",
+    "price_eur": 1.37,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.7
+  },
+  {
+    "name": "Tsingtao Lemon Pilsner olut 0% 0,33l tlk",
+    "brand": "Tsingtao",
+    "price_eur": 1.54,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.21
+  },
+  {
+    "name": "Kotimaista Vaalea lagerolut 4,5% 0,568 l tlk",
+    "brand": "Kotimaista",
+    "price_eur": 2.49,
+    "volume_ml": 568.0,
+    "price_per_liter": 4.12
+  },
+  {
+    "name": "BrewDog Punk IPA 5,4% 0,44l tölkki",
+    "brand": "BrewDog",
+    "price_eur": 3.5,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.95
+  },
+  {
+    "name": "Obolon Strong 7,1%",
+    "brand": "Obolon",
+    "price_eur": 3.8,
+    "volume_ml": null,
+    "price_per_liter": 7.3
+  },
+  {
+    "name": "Marsalkka Kulta Lager 6,2% olut 0,5l tölkki",
+    "brand": "Marsalkka",
+    "price_eur": 3.1,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.9
+  },
+  {
+    "name": "Lahden Erikois Juhlaolut 5,5% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.51,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.72
+  },
+  {
+    "name": "Heineken  alkoholiton olut 0,0% 0,33 l",
+    "brand": "Heineken",
+    "price_eur": 1.58,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.33
+  },
+  {
+    "name": "Corona Extra 4,5% 0,33L olut",
+    "brand": "Corona",
+    "price_eur": 2.29,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.64
+  },
+  {
+    "name": "Bavaria 0,0% Premium Original Non-Alcoholic Beer 50 cl tölkki alkoholiton olut",
+    "brand": "Bavaria",
+    "price_eur": 5.63,
+    "volume_ml": 500.0,
+    "price_per_liter": 2.52
+  },
+  {
+    "name": "Keisari Micro Ipa 2,8 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 1.9,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.5
+  },
+  {
+    "name": "Lahden Erikois NEIPA olut 5,5% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.19,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.08
+  },
+  {
+    "name": "Laitilan Kukko Tuima 8,0 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.78,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.26
+  },
+  {
+    "name": "8 x OLVI Export 5,2 % olut 0,33 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 15.12,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.27
+  },
+  {
+    "name": "Holba Premium 5,2% 0,5l olutpullo",
+    "brand": "Holba",
+    "price_eur": 3.77,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.34
+  },
+  {
+    "name": "Saku Tume 6,7% 50cl",
+    "brand": "Saku",
+    "price_eur": 4.01,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.82
+  },
+  {
+    "name": "Velkopopovicky Kozel Dark 3,8% 33cl tlk",
+    "brand": "Velkopopovicky",
+    "price_eur": 13.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.52
+  },
+  {
+    "name": "4 x Sol olut 4,2% 0,33 l",
+    "brand": "x",
+    "price_eur": 10.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.27
+  },
+  {
+    "name": "Saimaa Vahva Lager 7,0% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 3.46,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.62
+  },
+  {
+    "name": "Sandels 5,3 % olut 0,568 l tlk",
+    "brand": "Sandels",
+    "price_eur": 4.11,
+    "volume_ml": 568.0,
+    "price_per_liter": 6.97
+  },
+  {
+    "name": "Samson 1795 Blond 4,7% 50cl",
+    "brand": "Samson",
+    "price_eur": 3.51,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.82
+  },
+  {
+    "name": "6 x Sandels 4,7% olut  0,5 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 17.64,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.58
+  },
+  {
+    "name": "Novopacké pivo Valdstejn 7% 0,5l",
+    "brand": "Novopacké",
+    "price_eur": 3.62,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.04
+  },
+  {
+    "name": "Teisnacher Weisse olut 5,2% 0,5 l",
+    "brand": "Teisnacher",
+    "price_eur": 3.66,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.12
+  },
+  {
+    "name": "A. Le Coq Premium 4,5 % olut 0,33 l tlk",
+    "brand": "A.",
+    "price_eur": 1.25,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.33
+  },
+  {
+    "name": "Kotimaista Täysmallaslager 5,3% 0,5L olut",
+    "brand": "Kotimaista",
+    "price_eur": 2.55,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.8
+  },
+  {
+    "name": "Lahden Erikois NEIPA olut 0,5% 0,33 l",
+    "brand": "Lahden",
+    "price_eur": 1.68,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.64
+  },
+  {
+    "name": "6 x Heineken alkoholiton olut 0,0% 0,33 l",
+    "brand": "x",
+    "price_eur": 8.66,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.92
+  },
+  {
+    "name": "Clausthaler Lemon alkoholiton olut",
+    "brand": "Clausthaler",
+    "price_eur": 1.98,
+    "volume_ml": null,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "1664 Blanc  5  til-% olut 50cl tölkki",
+    "brand": "Blanc",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "OLVI Hi-Hop Mild IPA 2,5% olut 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 2.3,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.3
+  },
+  {
+    "name": "Pilsner Urquell 4,4% 50cl tlk",
+    "brand": "Pilsner",
+    "price_eur": 3.19,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.08
+  },
+  {
+    "name": "Volfas Engelman Rinktinis 5,2% 56,8cl tlk",
+    "brand": "Volfas",
+    "price_eur": 3.77,
+    "volume_ml": 568.0,
+    "price_per_liter": 6.37
+  },
+  {
+    "name": "Samson Original Czech Lager 5,1% 50cl",
+    "brand": "Samson",
+    "price_eur": 3.91,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.62
+  },
+  {
+    "name": "Drop Bear New World Lager 0,5 til-% 0,33 l tölkki",
+    "brand": "Drop",
+    "price_eur": 2.24,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.33
+  },
+  {
+    "name": "Stadin Panimo Oy Olutmestari Tumma Lager Gluteeniton 5,0% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 2.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.45
+  },
+  {
+    "name": "Praga Premium Pils lager 4,7% 500ml",
+    "brand": "Praga",
+    "price_eur": 3.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.92
+  },
+  {
+    "name": "6 x Heineken olut 5,0 % 0,33 l",
+    "brand": "x",
+    "price_eur": 12.3,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.76
+  },
+  {
+    "name": "Sauna Pale Ale 5% Fat Lizard Brewing Co.",
+    "brand": "Sauna",
+    "price_eur": 4.0,
+    "volume_ml": null,
+    "price_per_liter": 8.75
+  },
+  {
+    "name": "Toivo red ale 5,5% 0,33l",
+    "brand": "Toivo",
+    "price_eur": 3.15,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.24
+  },
+  {
+    "name": "Schlenkerla Rauchbier Märzen 5,1% 50cl",
+    "brand": "Schlenkerla",
+    "price_eur": 4.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.92
+  },
+  {
+    "name": "12 x Lapin Kulta olut 5,2% 0,33 l",
+    "brand": "x",
+    "price_eur": 20.88,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.82
+  },
+  {
+    "name": "Marsalkka Vahva Lager 8,0% olut 0,5l tölkki",
+    "brand": "Marsalkka",
+    "price_eur": 3.7,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.1
+  },
+  {
+    "name": "Karmeliten Kloster Dunkel 5,1% 50cl",
+    "brand": "Karmeliten",
+    "price_eur": 4.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.92
+  },
+  {
+    "name": "6 x Aura olut 5,2% 0,33 l",
+    "brand": "x",
+    "price_eur": 13.26,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.24
+  },
+  {
+    "name": "Hollandia Strong 7,5% 50cl tlk",
+    "brand": "Hollandia",
+    "price_eur": 3.81,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.32
+  },
+  {
+    "name": "Ettl Helles 4,8% 0.5L",
+    "brand": "Ettl",
+    "price_eur": 3.46,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.72
+  },
+  {
+    "name": "6xOLVI IPA 4,7 % olut 0,33 l tlk",
+    "brand": "IPA",
+    "price_eur": 12.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.06
+  },
+  {
+    "name": "Keisari Luomu Pils olut 4,5% 0,5l tölkki",
+    "brand": "Keisari",
+    "price_eur": 2.96,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.62
+  },
+  {
+    "name": "Lapin Kulta alkoholiton olut 0,0% 0,33 l",
+    "brand": "Lapin",
+    "price_eur": 1.09,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.85
+  },
+  {
+    "name": "Karhu Platina Lager olut 4,5 til-% tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.16,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.02
+  },
+  {
+    "name": "OLVI Hi-Hop Mild NEIPA 2,5 % olut 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 2.4,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.5
+  },
+  {
+    "name": "Keisari EloWehnä olut 4,7% 0,5l tlk",
+    "brand": "Keisari",
+    "price_eur": 2.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.68
+  },
+  {
+    "name": "Magic Gloves NEPA 5,3% 0,44 tlk",
+    "brand": "Magic",
+    "price_eur": 3.27,
+    "volume_ml": null,
+    "price_per_liter": 7.09
+  },
+  {
+    "name": "KOFF Suodattamaton olut 5,0 % tölkki 0,5 L",
+    "brand": "KOFF",
+    "price_eur": 2.77,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.24
+  },
+  {
+    "name": "8-pack Karhu Lager olut 8,0% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 20.56,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.33
+  },
+  {
+    "name": "Carlsberg Pilsner olut 5 til-% tölkki 0,5 L",
+    "brand": "Carlsberg",
+    "price_eur": 3.87,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.44
+  },
+  {
+    "name": "Duvel 6.66 6,6% 33cl plo",
+    "brand": "Duvel",
+    "price_eur": 4.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.82
+  },
+  {
+    "name": "Kanavan Panimo Kokka stout",
+    "brand": "Kanavan",
+    "price_eur": 3.29,
+    "volume_ml": null,
+    "price_per_liter": 9.67
+  },
+  {
+    "name": "KOFF Sitruunaolut olut 4,4 % tölkki 0,5 L",
+    "brand": "KOFF",
+    "price_eur": 2.86,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.42
+  },
+  {
+    "name": "Koff Stallion Lager olut 7,2 % tölkki 0,33 L",
+    "brand": "Koff",
+    "price_eur": 2.12,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.97
+  },
+  {
+    "name": "Estrella Galicia alkoholiton olut 0,0 % -til 0,25 l plo",
+    "brand": "Estrella",
+    "price_eur": 1.58,
+    "volume_ml": 250.0,
+    "price_per_liter": 5.92
+  },
+  {
+    "name": "Laitilan Kukko Vehnä 5,5 til-% 0,5L vehnäolut",
+    "brand": "Laitilan",
+    "price_eur": 3.31,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.32
+  },
+  {
+    "name": "Ettl Pils 4,5% 0.5L",
+    "brand": "Ettl",
+    "price_eur": 3.6,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.0
+  },
+  {
+    "name": "6xOLVI Tuplapukki 8,0 % 0,33 l tlk",
+    "brand": "Tuplapukki",
+    "price_eur": 15.48,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.36
+  },
+  {
+    "name": "San Miguel Fresca 4,4 % 33 cl olut",
+    "brand": "San",
+    "price_eur": 2.56,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.45
+  },
+  {
+    "name": "Saku Porter 6,9% 50cl",
+    "brand": "Saku",
+    "price_eur": 4.27,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.34
+  },
+  {
+    "name": "Corona Extra 4,5% 6x 0,33L olut",
+    "brand": "Corona",
+    "price_eur": 13.74,
+    "volume_ml": 1980.0,
+    "price_per_liter": 6.64
+  },
+  {
+    "name": "Peroni Nastro Azzurro 4,6 % 33 cl olut",
+    "brand": "Peroni",
+    "price_eur": 2.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.18
+  },
+  {
+    "name": "Brooklyn Special Effects lager olut 0,4 til-% lasipullo 0,33 L",
+    "brand": "Brooklyn",
+    "price_eur": 2.34,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.79
+  },
+  {
+    "name": "Leffe Blonde 0,0% alkoholiton",
+    "brand": "Leffe",
+    "price_eur": 2.04,
+    "volume_ml": null,
+    "price_per_liter": 5.73
+  },
+  {
+    "name": "6 x A. Le Coq Alkoholiton 0,0% olut 0,33 l tlk",
+    "brand": "x",
+    "price_eur": 6.03,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.59
+  },
+  {
+    "name": "OLVI Oceanic NEIPA 6,0 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "OLVI American IPA 6,5 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "Tsingtao Lager olut 4,7% 0,33l klp",
+    "brand": "Tsingtao",
+    "price_eur": 2.66,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.76
+  },
+  {
+    "name": "6 x Laitilan Kukko IPA 5,5 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 12.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.61
+  },
+  {
+    "name": "Laitilan Kukko Double IPA 7,7% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 4.28,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.26
+  },
+  {
+    "name": "Praga Dark lager 4,5% 500 ml plo",
+    "brand": "Praga",
+    "price_eur": 3.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.92
+  },
+  {
+    "name": "MARTENS Gold Lager 6 x 33cl 4,6% tlk olut",
+    "brand": "MARTENS",
+    "price_eur": 10.38,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.79
+  },
+  {
+    "name": "Korven Kutsu Wild Spruce Lager",
+    "brand": "Korven",
+    "price_eur": 3.99,
+    "volume_ml": null,
+    "price_per_liter": 8.73
+  },
+  {
+    "name": "Fuller's ESB 5,9% 50cl plo",
+    "brand": "Fuller's",
+    "price_eur": 4.57,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.94
+  },
+  {
+    "name": "ETKO Dry Hopped Pils 5 % 0,44l tölkki",
+    "brand": "ETKO",
+    "price_eur": 4.19,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.18
+  },
+  {
+    "name": "Karhu Kupari Lager olut 4,7 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.17,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.04
+  },
+  {
+    "name": "Corona 4.5% TLK 6x0,33L",
+    "brand": "Corona",
+    "price_eur": 11.82,
+    "volume_ml": 1980.0,
+    "price_per_liter": 5.52
+  },
+  {
+    "name": "Rohozec Pomelo Fruit Beer 2,2%",
+    "brand": "Rohozec",
+    "price_eur": 2.96,
+    "volume_ml": null,
+    "price_per_liter": 5.72
+  },
+  {
+    "name": "Stallhagen Original 4,5% olut 0,5l",
+    "brand": "Stallhagen",
+    "price_eur": 3.59,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.88
+  },
+  {
+    "name": "Foster's olut  4,5% 6 x 0,5 l",
+    "brand": "Foster's",
+    "price_eur": 14.16,
+    "volume_ml": 3000.0,
+    "price_per_liter": 4.42
+  },
+  {
+    "name": "Kotimaista Lager olut 4,3  til-% tölkki 0,33 L",
+    "brand": "Kotimaista",
+    "price_eur": 1.11,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.91
+  },
+  {
+    "name": "Lasso Zero alkoholiton 0,0%  lagerolut 33cl tlk",
+    "brand": "Lasso",
+    "price_eur": 0.99,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.55
+  },
+  {
+    "name": "6 x A. Le Coq Gold 4,7% olut 0,33 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 8.04,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.61
+  },
+  {
+    "name": "Bavaria 0,0% Premium Original Non-Alcoholic Beer 50 cl tölkki alkoholiton olut",
+    "brand": "Bavaria",
+    "price_eur": 1.58,
+    "volume_ml": 500.0,
+    "price_per_liter": 2.86
+  },
+  {
+    "name": "Marsalkka Lager 4,6% olut 0,5l tölkki",
+    "brand": "Marsalkka",
+    "price_eur": 2.1,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.9
+  },
+  {
+    "name": "Sandels 4,7 % olut 0,568 l tlk",
+    "brand": "Sandels",
+    "price_eur": 3.49,
+    "volume_ml": 568.0,
+    "price_per_liter": 5.88
+  },
+  {
+    "name": "Laitilan Kukko Pils Alkoholiton 0,33L olut",
+    "brand": "Laitilan",
+    "price_eur": 1.48,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.03
+  },
+  {
+    "name": "24-pack Karhu Lager olut 4,6% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 31.68,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.55
+  },
+  {
+    "name": "Laitilan Kukko IPA Alkoholiton 0,33L olut",
+    "brand": "Laitilan",
+    "price_eur": 1.48,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.03
+  },
+  {
+    "name": "Õllenaut Kaineken IPA Alkoholiton olut <0,5% 0,33l",
+    "brand": "Õllenaut",
+    "price_eur": 1.98,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Fiskarsin Panimo Villi ja Vapaa Raspberry Sour Ale 0,5% 33cl tölkki",
+    "brand": "Fiskarsin",
+    "price_eur": 2.68,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.67
+  },
+  {
+    "name": "Suomenlinnan Panimo Alkoholiton Ton Ipa 0,5% tölkki olut 33cl",
+    "brand": "Suomenlinnan",
+    "price_eur": 2.28,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.45
+  },
+  {
+    "name": "6-pack 1664 Blanc olut 5% tölkki 0,33 L",
+    "brand": "Blanc",
+    "price_eur": 14.28,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.76
+  },
+  {
+    "name": "Paulaner Weissbier Munich Wheat Beer 5,5% 0,5l oluttölkki",
+    "brand": "Paulaner",
+    "price_eur": 3.86,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.42
+  },
+  {
+    "name": "Kotimaista IPA olut 4,7% 0,5L",
+    "brand": "Kotimaista",
+    "price_eur": 2.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.68
+  },
+  {
+    "name": "Keisari Micro Neipa 2,8 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 1.9,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.5
+  },
+  {
+    "name": "Fat Lizard 0,44l Ankle Slapper Surf Ale olut 5,2% gluteeniton",
+    "brand": "Fat",
+    "price_eur": 4.0,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.75
+  },
+  {
+    "name": "Suomenlinnan Panimo 50cl Horn IPA 5,5% tölkki olut",
+    "brand": "Suomenlinnan",
+    "price_eur": 4.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.82
+  },
+  {
+    "name": "Lahden Erikois Hazy Pale Ale olut 4,8% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.17,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.04
+  },
+  {
+    "name": "Sinebrychoff Light Beer gluteeniton lager  olut 4,1 % tölkki 0,5 L",
+    "brand": "Sinebrychoff",
+    "price_eur": 3.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.82
+  },
+  {
+    "name": "Kloster Sheyern Gold Hell vaalea lager olut 50 cl alk 5,4%",
+    "brand": "Kloster",
+    "price_eur": 4.37,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.54
+  },
+  {
+    "name": "Mufloni Vadelma Berliner Weisse 0,44 l tölkki alkoholi 5%",
+    "brand": "Mufloni",
+    "price_eur": 3.9,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.52
+  },
+  {
+    "name": "Saku lager olut 4,6 til-% tölkki 0,5 L",
+    "brand": "Saku",
+    "price_eur": 3.27,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.24
+  },
+  {
+    "name": "A. Le Coq Double Bock 7% 20x50cl plo",
+    "brand": "A.",
+    "price_eur": 3.61,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.02
+  },
+  {
+    "name": "Pilsner Urquell  4,4% 50cl olut",
+    "brand": "Pilsner",
+    "price_eur": 4.3,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.4
+  },
+  {
+    "name": "Saku On Ice Citrus 4,0% 33cl",
+    "brand": "Saku",
+    "price_eur": 2.6,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.58
+  },
+  {
+    "name": "Clausthaler alkoholiton olut <0,49% 0,33l",
+    "brand": "Clausthaler",
+    "price_eur": 1.98,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Shepherd Neame IPA 6,1 % 50 cl plo",
+    "brand": "Shepherd",
+    "price_eur": 4.57,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.94
+  },
+  {
+    "name": "Lapin Kulta olut 5,2% 0,5 l",
+    "brand": "Lapin",
+    "price_eur": 3.11,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.92
+  },
+  {
+    "name": "Stadin Panimo Oy Olutmestari Kuiva Tuplapukki 8,0% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 3.39,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.36
+  },
+  {
+    "name": "Stella Artois 5% 0,33L CAN 6-PACK",
+    "brand": "Stella",
+    "price_eur": 14.28,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.76
+  },
+  {
+    "name": "Karmeliten Kloster Gold 5,1% 50cl",
+    "brand": "Karmeliten",
+    "price_eur": 4.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.92
+  },
+  {
+    "name": "OLVI Export 5,2% 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.19,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.08
+  },
+  {
+    "name": "CoolHead Heart of Gold DIPA 0,44L tlk 8%",
+    "brand": "CoolHead",
+    "price_eur": 5.5,
+    "volume_ml": 440.0,
+    "price_per_liter": 12.16
+  },
+  {
+    "name": "Krombacher Pils 4,8% 50cl",
+    "brand": "Krombacher",
+    "price_eur": 4.07,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.94
+  },
+  {
+    "name": "24-pack Coop Lager olut 4,2 % tölkki 0,33 L",
+    "brand": "Coop",
+    "price_eur": 24.72,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.67
+  },
+  {
+    "name": "Keisari Lager olut 4,5 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 2.2,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.1
+  },
+  {
+    "name": "24 x A. Le Coq Premium 4,5% olut 0,33 l tlk salkku",
+    "brand": "x",
+    "price_eur": 30.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.33
+  },
+  {
+    "name": "A. Le Coq Premium 4,5% olut 0,5 l tlk",
+    "brand": "A.",
+    "price_eur": 2.35,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.4
+  },
+  {
+    "name": "Keisari Mexican Lager 4,5% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 2.75,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.2
+  },
+  {
+    "name": "Birra Moretti 4,6% olut 0,5 l",
+    "brand": "Birra",
+    "price_eur": 3.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.68
+  },
+  {
+    "name": "Spaten Helles olut 5,2% 0,5l",
+    "brand": "Spaten",
+    "price_eur": 3.97,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.74
+  },
+  {
+    "name": "Paulaner Münchner Hell Munich Lager 4,9% 0,5l tölkki",
+    "brand": "Paulaner",
+    "price_eur": 3.41,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.52
+  },
+  {
+    "name": "A. Le Coq IPA 0,0 % alkoholiton olut 0,33 l tlk",
+    "brand": "A.",
+    "price_eur": 1.48,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.03
+  },
+  {
+    "name": "Velkopopovický Kozel non-alcoholic 0,0% 50cl tlk",
+    "brand": "Velkopopovický",
+    "price_eur": 2.04,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.78
+  },
+  {
+    "name": "Haze Oddity NEIPA 5,0% 0,44l tlk",
+    "brand": "Haze",
+    "price_eur": 4.4,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.66
+  },
+  {
+    "name": "OLVI Colorado Pale Ale 6,5 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "Lahden Erikois Pacific Coast IPA olut 5,3% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.19,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.08
+  },
+  {
+    "name": "Suomenlinnan Panimo Gyllenborg Westcoast IPA 6% 50cl tölkki",
+    "brand": "Suomenlinnan",
+    "price_eur": 4.16,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.02
+  },
+  {
+    "name": "To Öl #IPA 5,9% 0,44l oluttölkki",
+    "brand": "To",
+    "price_eur": 3.86,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.43
+  },
+  {
+    "name": "Saimaa Lemon Lime Radler 2,8% 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 1.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.68
+  },
+  {
+    "name": "Keisari Dark olut 0,5l 4,5 til-% tölkki",
+    "brand": "Keisari",
+    "price_eur": 2.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.82
+  },
+  {
+    "name": "CoolHead Naked Sauna Sour hapanolut 4% 0,44l",
+    "brand": "CoolHead",
+    "price_eur": 4.16,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.11
+  },
+  {
+    "name": "CoolHead Brew Peaches 4,0%",
+    "brand": "CoolHead",
+    "price_eur": 4.4,
+    "volume_ml": null,
+    "price_per_liter": 9.66
+  },
+  {
+    "name": "CoolHead Brew Tropical Sour 4% 0,44l",
+    "brand": "CoolHead",
+    "price_eur": 4.4,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.66
+  },
+  {
+    "name": "Foster's olut 4,5% 0,568 l",
+    "brand": "Foster's",
+    "price_eur": 3.21,
+    "volume_ml": 568.0,
+    "price_per_liter": 5.39
+  },
+  {
+    "name": "Tornion Panimo 1873 Hunaja-Bock 7,3% 0.44L",
+    "brand": "Tornion",
+    "price_eur": 4.19,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.18
+  },
+  {
+    "name": "Lindemans Kriek 0,25l kirsikkaolut 3,5%",
+    "brand": "Lindemans",
+    "price_eur": 3.76,
+    "volume_ml": 250.0,
+    "price_per_liter": 14.64
+  },
+  {
+    "name": "Karjala III olut 4,5% 0,568 l",
+    "brand": "Karjala",
+    "price_eur": 3.21,
+    "volume_ml": 568.0,
+    "price_per_liter": 5.39
+  },
+  {
+    "name": "Sininen olut 4,5% 0,5 l",
+    "brand": "Sininen",
+    "price_eur": 2.66,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.02
+  },
+  {
+    "name": "To Öl House of Pale 5.5% 0,44l oluttölkki",
+    "brand": "To",
+    "price_eur": 3.9,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.52
+  },
+  {
+    "name": "Mufloni Tropical Lager 0,44 l tlk 5 til- %",
+    "brand": "Mufloni",
+    "price_eur": 3.2,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.93
+  },
+  {
+    "name": "RPS Comono 4,6% 0,44L TLK",
+    "brand": "RPS",
+    "price_eur": 2.8,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.02
+  },
+  {
+    "name": "Tornion Panimo Siipiweikot Siipilager 4,5% 0,44L",
+    "brand": "Tornion",
+    "price_eur": 3.55,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.73
+  },
+  {
+    "name": "Mufloni DIPA 0,44 l tölkki alkoholi 8%",
+    "brand": "Mufloni",
+    "price_eur": 4.27,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.36
+  },
+  {
+    "name": "Korven Savu Savuolut 5% 0,33l",
+    "brand": "Korven",
+    "price_eur": 3.89,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.48
+  },
+  {
+    "name": "Saku On Ice Pomegranate 4,0% 33cl",
+    "brand": "Saku",
+    "price_eur": 2.6,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.58
+  },
+  {
+    "name": "Korven Kutsu Classic Lager",
+    "brand": "Korven",
+    "price_eur": 3.89,
+    "volume_ml": null,
+    "price_per_liter": 11.48
+  },
+  {
+    "name": "To Öl #SIPA 4,7% 0,44l oluttölkki",
+    "brand": "To",
+    "price_eur": 3.66,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.98
+  },
+  {
+    "name": "RPS Soulmate NEIPA 7,7%",
+    "brand": "RPS",
+    "price_eur": 4.3,
+    "volume_ml": null,
+    "price_per_liter": 9.43
+  },
+  {
+    "name": "Karhu IPA olut 6,0 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.68
+  },
+  {
+    "name": "Shepherd Neame Spitfire Golden Ale 4,3% 50cl",
+    "brand": "Shepherd",
+    "price_eur": 4.4,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.6
+  },
+  {
+    "name": "Damm Lemon 3.2% 0,33l olutpullo",
+    "brand": "Damm",
+    "price_eur": 2.5,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.27
+  },
+  {
+    "name": "Bohemia Regent Tumma Lager Olut 4,7% 50cl tölkki",
+    "brand": "Bohemia",
+    "price_eur": 3.1,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.9
+  },
+  {
+    "name": "Karmeliten Kloster Doppelbock 8% 50cl",
+    "brand": "Karmeliten",
+    "price_eur": 4.66,
+    "volume_ml": 500.0,
+    "price_per_liter": 9.12
+  },
+  {
+    "name": "Jever Pilsener 0,33 l olut",
+    "brand": "Jever",
+    "price_eur": 3.06,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.97
+  },
+  {
+    "name": "Coop alkoholiton tumma lager 0,0% 0,33l tlk",
+    "brand": "Coop",
+    "price_eur": 0.99,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.55
+  },
+  {
+    "name": "Sol olut 4,2% 0,33 l",
+    "brand": "Sol",
+    "price_eur": 2.5,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.27
+  },
+  {
+    "name": "Laitilan Kukko Lager Alkoholiton 0,33L olut",
+    "brand": "Laitilan",
+    "price_eur": 1.48,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.03
+  },
+  {
+    "name": "8 x Sandels 4,7% olut 0,33 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 16.4,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.76
+  },
+  {
+    "name": "Aura olut 4,5% 0,5 l",
+    "brand": "Aura",
+    "price_eur": 2.5,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.7
+  },
+  {
+    "name": "Koff gluteeniton Lager olut 2,5 % tölkki 0,33 L",
+    "brand": "Koff",
+    "price_eur": 1.28,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.42
+  },
+  {
+    "name": "Sandels 5,3 % olut 0,5 l tlk",
+    "brand": "Sandels",
+    "price_eur": 3.61,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.92
+  },
+  {
+    "name": "Keisari Micro Lager 2,8 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 1.9,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.5
+  },
+  {
+    "name": "Karhu Lager olut 4,6 til-% lasipullo 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 2.26,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.55
+  },
+  {
+    "name": "Lähiö 4,8% Lager 0,44l tlk",
+    "brand": "Lähiö",
+    "price_eur": 4.09,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.95
+  },
+  {
+    "name": "San Miguel 0,0% Lemon Radler 33cl",
+    "brand": "San",
+    "price_eur": 1.49,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.21
+  },
+  {
+    "name": "Stella Artois 0.0% Premium lager olut 33 cl",
+    "brand": "Stella",
+    "price_eur": 1.94,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.58
+  },
+  {
+    "name": "Saimaa IPA 4,5% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 2.76,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.22
+  },
+  {
+    "name": "Weihenstephaner Hefe Weissbier 5,4% 50cl",
+    "brand": "Weihenstephaner",
+    "price_eur": 4.37,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.54
+  },
+  {
+    "name": "OLVI IPA 4,7% olut 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 2.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.68
+  },
+  {
+    "name": "Saimaa Blanc 5,0% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 3.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.82
+  },
+  {
+    "name": "Saimaa New Zealand NEIPA 6% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 3.46,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.62
+  },
+  {
+    "name": "Saimaa California IPA 5,5% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 3.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.82
+  },
+  {
+    "name": "Salama Brewing Citra Overdrive x Chinook NEPA 5,5% 440mml tölkki",
+    "brand": "Salama",
+    "price_eur": 3.27,
+    "volume_ml": null,
+    "price_per_liter": 7.09
+  },
+  {
+    "name": "Karhu Galaxy NEIPA olut 5,6 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.69,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.08
+  },
+  {
+    "name": "Stadin Panimo Oy Stadin West Coast IPA 5,3% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 3.55,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.73
+  },
+  {
+    "name": "Mufloni CCCIPA 0,44 l tölkki alkoholi 5,5%",
+    "brand": "Mufloni",
+    "price_eur": 3.8,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.3
+  },
+  {
+    "name": "Laitilan Kukko IPA 5,5 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.17,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.04
+  },
+  {
+    "name": "Saimaa Blonde Ale 4,2% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 2.39,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.48
+  },
+  {
+    "name": "Shepherd Neame Bishops Finger 5,2% 50cl plo",
+    "brand": "Shepherd",
+    "price_eur": 4.41,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.62
+  },
+  {
+    "name": "Salama Brewing Passion Razzie Sour 6,2% 0,44l tölkki",
+    "brand": "Salama",
+    "price_eur": 3.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.73
+  },
+  {
+    "name": "CoolHead Salmiac Licorice Cherry Sour 0,44L tlk 5%",
+    "brand": "CoolHead",
+    "price_eur": 4.76,
+    "volume_ml": 440.0,
+    "price_per_liter": 10.48
+  },
+  {
+    "name": "Staropramen Dark Lager olut 4,4  til-% tölkki 0,5 L",
+    "brand": "Staropramen",
+    "price_eur": 3.26,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.22
+  },
+  {
+    "name": "Suomenlinnan Panimo 50cl Helsinki Porter 5,5% tölkki olut",
+    "brand": "Suomenlinnan",
+    "price_eur": 3.96,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.62
+  },
+  {
+    "name": "CoolHead Blueberry Pie 6,0% 0,44l tlk",
+    "brand": "CoolHead",
+    "price_eur": 4.84,
+    "volume_ml": 440.0,
+    "price_per_liter": 11.0
+  },
+  {
+    "name": "Tornion Panimo Slava Pils 5,0% 0,44L",
+    "brand": "Tornion",
+    "price_eur": 3.59,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.82
+  },
+  {
+    "name": "Iso-Kallan Panimo METSAMAN LUIPAKKA 0,33KLP 5%",
+    "brand": "Iso-Kallan",
+    "price_eur": 3.89,
+    "volume_ml": null,
+    "price_per_liter": 11.48
+  },
+  {
+    "name": "Stadin Panimo Oy Olutmestari Lager gluteeniton 5,0% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 2.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.45
+  },
+  {
+    "name": "18 x Aura olut 4,5% 0,33 l",
+    "brand": "x",
+    "price_eur": 29.16,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.45
+  },
+  {
+    "name": "6xSandels Juhlaolut Suodattamaton 5,3 % 0,33 l tlk",
+    "brand": "Juhlaolut",
+    "price_eur": 13.44,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.33
+  },
+  {
+    "name": "6 x Laitilan Kukko Tuima 8,0 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 14.28,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.76
+  },
+  {
+    "name": "Takatalo & Tompuri 33cl Kaski Kylmäsavulager 5% klp olut",
+    "brand": "Takatalo",
+    "price_eur": 3.56,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.48
+  },
+  {
+    "name": "Mallaskoski Double Hopnosis Double IPA 7,5% 44cl",
+    "brand": "Mallaskoski",
+    "price_eur": 4.4,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.66
+  },
+  {
+    "name": "Laitilan Kukko Dry Lager 4,5 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.2,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.1
+  },
+  {
+    "name": "Suomenlinnan Panimo Katamaran Doppelbock 7,5% 50cl tölkki",
+    "brand": "Suomenlinnan",
+    "price_eur": 4.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.82
+  },
+  {
+    "name": "Hailuodon panimo Vehnäolut luomu 4,7% 0,75 l",
+    "brand": "Hailuodon",
+    "price_eur": 8.66,
+    "volume_ml": 750.0,
+    "price_per_liter": 11.41
+  },
+  {
+    "name": "Maku Brewing 5,5% 0.33l Chinook IPA olut tlk",
+    "brand": "Maku",
+    "price_eur": 2.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.33
+  },
+  {
+    "name": "Iso-Kallan Panimo Kallatar 6% 0,33KLP",
+    "brand": "Iso-Kallan",
+    "price_eur": 3.95,
+    "volume_ml": null,
+    "price_per_liter": 11.67
+  },
+  {
+    "name": "Coop Cerveza Mexican style lager 4,5% 0,33l pullo",
+    "brand": "Coop",
+    "price_eur": 1.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.45
+  },
+  {
+    "name": "Keisari Birra Chiara 4,6 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 2.75,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.2
+  },
+  {
+    "name": "12 x Laitilan Kukko Lager 4,7 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 16.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.79
+  },
+  {
+    "name": "24-pack Kotimaista Lager olut 4,3 % tölkki 0,33 L",
+    "brand": "Kotimaista",
+    "price_eur": 26.64,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.91
+  },
+  {
+    "name": "Heineken olut 5,0% 0,5 l",
+    "brand": "Heineken",
+    "price_eur": 3.17,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.04
+  },
+  {
+    "name": "Asahi Super Dry 5,0 til-%",
+    "brand": "Asahi",
+    "price_eur": 3.51,
+    "volume_ml": null,
+    "price_per_liter": 6.72
+  },
+  {
+    "name": "Lapin Kulta Pure gluteeniton luomuolut 2,7% 0,33 l",
+    "brand": "Lapin",
+    "price_eur": 1.55,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.24
+  },
+  {
+    "name": "Mythos Lager 5 til-% lasipullo 33cl",
+    "brand": "Mythos",
+    "price_eur": 2.66,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.76
+  },
+  {
+    "name": "Laitilan Kukko Helles 5,0 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.17,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.04
+  },
+  {
+    "name": "8-pack Koff Lager olut 4,5 % tölkki 0,33 L",
+    "brand": "Koff",
+    "price_eur": 12.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.39
+  },
+  {
+    "name": "6 x Laitilan Kukko Helles 5,0 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 11.82,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.52
+  },
+  {
+    "name": "San Miguel 4,5% 0,5L PALPA-tölkki olut",
+    "brand": "San",
+    "price_eur": 2.96,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.62
+  },
+  {
+    "name": "OLVI Ykkönen 2,7% olut 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 2.2,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.1
+  },
+  {
+    "name": "Märichello american lager 5,2% 0,44 tlk",
+    "brand": "Märichello",
+    "price_eur": 4.89,
+    "volume_ml": null,
+    "price_per_liter": 10.77
+  },
+  {
+    "name": "18 x Laitilan Kukko Lager 4,5 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 24.66,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.7
+  },
+  {
+    "name": "Kirin Ichiban 5% 0,5l japanilainen olut tölkki",
+    "brand": "Kirin",
+    "price_eur": 3.9,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.8
+  },
+  {
+    "name": "Solmu Dry Lager olut 4,7 % tölkki 0,5 L",
+    "brand": "Solmu",
+    "price_eur": 3.41,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.52
+  },
+  {
+    "name": "Krombacher Weizen Non-Alcoholic 50cl",
+    "brand": "Krombacher",
+    "price_eur": 2.34,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.48
+  },
+  {
+    "name": "To Öl Implosion non-alcoholic beer 0,3% 0,33l alkoholiton oluttölkki",
+    "brand": "To",
+    "price_eur": 1.88,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.24
+  },
+  {
+    "name": "Keisari Mosaic IPA 5,2 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 2.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.68
+  },
+  {
+    "name": "Saimaa APA 5% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 2.96,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.62
+  },
+  {
+    "name": "Salama Brewing Trucks Use Low Gear NEIPA 7,0% 0,44l tölkki",
+    "brand": "Salama",
+    "price_eur": 3.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.73
+  },
+  {
+    "name": "OLVI NEIPA 5,0 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.45,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.6
+  },
+  {
+    "name": "Kirkstall Double Diamond Pale Ale 3,8% 44cl Tölkki",
+    "brand": "Kirkstall",
+    "price_eur": 3.0,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.48
+  },
+  {
+    "name": "Tornion Panimon Arctic IPA gluten free 5,5% 0,44L",
+    "brand": "Tornion",
+    "price_eur": 3.95,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.64
+  },
+  {
+    "name": "Karhu Polaris IPA olut 4,5 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.26,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.22
+  },
+  {
+    "name": "Malmgård Surf Ale 4,5% olut 0,44l tölkki",
+    "brand": "Malmgård",
+    "price_eur": 3.2,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.93
+  },
+  {
+    "name": "OLVI New Zealand Pale Ale 5,0 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.45,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.6
+  },
+  {
+    "name": "Tired Uncle Brewing Pacific Uncle IPA 6,7% 0,44L TLK",
+    "brand": "Tired",
+    "price_eur": 4.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 11.0
+  },
+  {
+    "name": "Maku Brewing Citra IPA 4,5 % olut tlk",
+    "brand": "Maku",
+    "price_eur": 2.96,
+    "volume_ml": null,
+    "price_per_liter": 8.52
+  },
+  {
+    "name": "Karvilan Panimo Korven Kutsu Wild Juniper NEPA",
+    "brand": "Karvilan",
+    "price_eur": 4.49,
+    "volume_ml": null,
+    "price_per_liter": 9.86
+  },
+  {
+    "name": "Maku Brewing Bastu Pale Ale 5% 0.33l olut tölkki",
+    "brand": "Maku",
+    "price_eur": 2.86,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.21
+  },
+  {
+    "name": "Guinness Draught Stout olut 4,2% 0,44 l",
+    "brand": "Guinness",
+    "price_eur": 4.26,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.34
+  },
+  {
+    "name": "Uncle's SubLime Oat Sour w/ Lime 5% 0,44 L TLK",
+    "brand": "Uncle's",
+    "price_eur": 4.59,
+    "volume_ml": 440.0,
+    "price_per_liter": 10.09
+  },
+  {
+    "name": "OLVI Iisalmi Porter 6,5 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "6 x Laitilan Kukko Vahva Pils 5,5 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 10.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.0
+  },
+  {
+    "name": "Takatalo & Tompuri KASKI Mustakaura 0,33L 5%",
+    "brand": "Takatalo",
+    "price_eur": 3.56,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.48
+  },
+  {
+    "name": "Saku Kuld 5,2% 50cl",
+    "brand": "Saku",
+    "price_eur": 3.81,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.42
+  },
+  {
+    "name": "Iso-Kallan Panimo ESB olut 5.4% 0.33l pullo",
+    "brand": "Iso-Kallan",
+    "price_eur": 3.89,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.48
+  },
+  {
+    "name": "8 x Lapin Kulta Pure gluteeniton luomuolut 4,5% 0,33 l",
+    "brand": "x",
+    "price_eur": 16.32,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.73
+  },
+  {
+    "name": "Stallhagen Hoppy 5% olut 0,5l",
+    "brand": "Stallhagen",
+    "price_eur": 3.69,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.08
+  },
+  {
+    "name": "Maku Brewing Vaalee Blanche 4,9% olut tlk",
+    "brand": "Maku",
+    "price_eur": 3.02,
+    "volume_ml": null,
+    "price_per_liter": 8.7
+  },
+  {
+    "name": "Kopparberg Fruit Lager Lemon & Lime 5,0% lager olut pullo 33cl",
+    "brand": "Kopparberg",
+    "price_eur": 3.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.79
+  },
+  {
+    "name": "HIISI Homunculus Lupus Imperial IPA 8,0%",
+    "brand": "HIISI",
+    "price_eur": 5.05,
+    "volume_ml": null,
+    "price_per_liter": 15.0
+  },
+  {
+    "name": "Bernard Tumma Lager 12° Olut 0,5l 5,0% klpkv",
+    "brand": "Bernard",
+    "price_eur": 4.51,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.82
+  },
+  {
+    "name": "Tucher Bajuvator Dobbelbock dunkel 50 cl alk 7,5 -til %",
+    "brand": "Tucher",
+    "price_eur": 5.48,
+    "volume_ml": 500.0,
+    "price_per_liter": 10.76
+  },
+  {
+    "name": "Coop lager olut 2,8% 6x0,33l",
+    "brand": "Coop",
+    "price_eur": 5.7,
+    "volume_ml": 1980.0,
+    "price_per_liter": 2.42
+  },
+  {
+    "name": "24-pack KOFF Lager olut 4,5 % tölkki 0,33 L",
+    "brand": "KOFF",
+    "price_eur": 28.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.18
+  },
+  {
+    "name": "Sandels 5,3% olut 0,33 l tlk",
+    "brand": "Sandels",
+    "price_eur": 2.1,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.91
+  },
+  {
+    "name": "20-pack Karhu Lager olut 4,6 % tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 26.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.61
+  },
+  {
+    "name": "Karhu Tumma Lager olut 0,0 % tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 1.48,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.03
+  },
+  {
+    "name": "6 x Sininen olut 3,5% 0,33 l",
+    "brand": "x",
+    "price_eur": 7.02,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.09
+  },
+  {
+    "name": "Peroni Nastro Azzurro 5,0 til-% 0,5L tölkki",
+    "brand": "Peroni",
+    "price_eur": 3.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.68
+  },
+  {
+    "name": "6 x Sandels 5,3% olut 0,33 l tlk kutiste",
+    "brand": "x",
+    "price_eur": 12.96,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.09
+  },
+  {
+    "name": "6 x Kotimaista Täysmallaslager 5,3% 0,33L olut",
+    "brand": "x",
+    "price_eur": 9.3,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.24
+  },
+  {
+    "name": "Budweiser 5,0% 0,50l tölkki",
+    "brand": "Budweiser",
+    "price_eur": 3.51,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.72
+  },
+  {
+    "name": "Sandels 4,7 % olut 0,33 l klp",
+    "brand": "Sandels",
+    "price_eur": 2.2,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.36
+  },
+  {
+    "name": "6 x Aura olut 4,5% 0,33 l",
+    "brand": "x",
+    "price_eur": 9.72,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.45
+  },
+  {
+    "name": "Velkopopovicky Kozel Premium 4,6% 0,5 l tlk olut",
+    "brand": "Velkopopovicky",
+    "price_eur": 3.19,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.08
+  },
+  {
+    "name": "Asahi Super Dry 0,0% alkoholiton olut 33cl plo",
+    "brand": "Asahi",
+    "price_eur": 1.98,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "15-pack Karhu Lager olut 5,3% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 28.65,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.33
+  },
+  {
+    "name": "OLVI Frisco Hoppy Lager 5,0 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.45,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.6
+  },
+  {
+    "name": "1664 Lager olut 5 % tölkki 0,50L",
+    "brand": "Lager",
+    "price_eur": 3.67,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.04
+  },
+  {
+    "name": "Tornion Panimon Lapland Original Lager 5,2% 6x0,33l",
+    "brand": "Tornion",
+    "price_eur": 12.84,
+    "volume_ml": 1980.0,
+    "price_per_liter": 6.03
+  },
+  {
+    "name": "Lahden Erikois A olut 5,3% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.47,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.64
+  },
+  {
+    "name": "Maku Amarillo Váncari Mexican Lager öl 4,5 % 0,33 l",
+    "brand": "Maku",
+    "price_eur": 2.59,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.39
+  },
+  {
+    "name": "Brooklyn Lager olut 5,2 % tölkki 0,50 L",
+    "brand": "Brooklyn",
+    "price_eur": 3.91,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.52
+  },
+  {
+    "name": "Birra Corelli lager 4,5% 0,5l oluttölkki",
+    "brand": "Birra",
+    "price_eur": 2.5,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.7
+  },
+  {
+    "name": "Stadin Panimo Oy Stadin American Lager 5,3% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 3.55,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.73
+  },
+  {
+    "name": "6-pack Budejovicky Budvar Original Czech lager 5% 0,33l oluttölkki",
+    "brand": "Budejovicky",
+    "price_eur": 13.98,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.61
+  },
+  {
+    "name": "Birra Moretti Zero alkoholiton olut 0,33l",
+    "brand": "Birra",
+    "price_eur": 1.98,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Brooklyn Special Effects IPA alkoholiton olut 0,4 % lasipullo 0,33 L",
+    "brand": "Brooklyn",
+    "price_eur": 2.34,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.79
+  },
+  {
+    "name": "Lahden Erikois IPA olut 0,5% 0,33 l",
+    "brand": "Lahden",
+    "price_eur": 1.64,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.52
+  },
+  {
+    "name": "Staropramen alkoholiton lager olut pullo 0,33 L",
+    "brand": "Staropramen",
+    "price_eur": 1.84,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.27
+  },
+  {
+    "name": "Õllenaut Kaineken Citra Pale Ale Alkoholiton olut <0,5% 0,33l",
+    "brand": "Õllenaut",
+    "price_eur": 1.98,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Karhu Alkoholiton Lager olut 0,0% tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 2.04,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.78
+  },
+  {
+    "name": "Saimaa Alkoholiton Lager 0,3% olut 0,33 l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 1.54,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.21
+  },
+  {
+    "name": "8-pack Karhu Alkoholiton Lager olut 0,0% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 9.45,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.13
+  },
+  {
+    "name": "Tsingtao Zero Alcohol Lager 0,0%",
+    "brand": "Tsingtao",
+    "price_eur": 1.48,
+    "volume_ml": null,
+    "price_per_liter": 4.03
+  },
+  {
+    "name": "Kirin Ichiban Alcohol Free beer 0,0% 0,33l japanilainen olut pullo",
+    "brand": "Kirin",
+    "price_eur": 2.08,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.0
+  },
+  {
+    "name": "Clausthaler Grapefruit 0% alc.free",
+    "brand": "Clausthaler",
+    "price_eur": 1.98,
+    "volume_ml": null,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Weihenstephaner Vitus 7,7% 50cl plo",
+    "brand": "Weihenstephaner",
+    "price_eur": 4.92,
+    "volume_ml": 500.0,
+    "price_per_liter": 9.64
+  },
+  {
+    "name": "RPS Rock BLANC 5,0%",
+    "brand": "RPS",
+    "price_eur": 2.9,
+    "volume_ml": null,
+    "price_per_liter": 6.25
+  },
+  {
+    "name": "Hoegaarden witbier olut 4,9% 0,33l",
+    "brand": "Hoegaarden",
+    "price_eur": 2.71,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.91
+  },
+  {
+    "name": "1664  Rose olut 4,5 % tölkki 0,50L",
+    "brand": "Rose",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "Karhu Nectaron IPA olut 5,0 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.27,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.24
+  },
+  {
+    "name": "Erdinger Pikantus 7,3 % 50 cl plo",
+    "brand": "Erdinger",
+    "price_eur": 4.78,
+    "volume_ml": 500.0,
+    "price_per_liter": 9.36
+  },
+  {
+    "name": "RPS Paper NEIPA 5,0%",
+    "brand": "RPS",
+    "price_eur": 2.9,
+    "volume_ml": null,
+    "price_per_liter": 6.25
+  },
+  {
+    "name": "Saimaa Vahva IPA 7,0% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 4.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.7
+  },
+  {
+    "name": "CoolHead Brew Best Coast West Coast IPA 5% 0,44l",
+    "brand": "CoolHead",
+    "price_eur": 4.2,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.2
+  },
+  {
+    "name": "Leffe Blonde 6,6% 0,33l",
+    "brand": "Leffe",
+    "price_eur": 3.99,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.79
+  },
+  {
+    "name": "Tornion Panimo Lapland Red Ale gluteeniton 5,2% 0,44L",
+    "brand": "Tornion",
+    "price_eur": 3.65,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.95
+  },
+  {
+    "name": "BrewDog Hazy Jane 5,0% 0,44l tölkki",
+    "brand": "BrewDog",
+    "price_eur": 4.3,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.77
+  },
+  {
+    "name": "ETKO Dream of Green IPA 6 % 0,44l tölkki",
+    "brand": "ETKO",
+    "price_eur": 4.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 11.0
+  },
+  {
+    "name": "Lagunitas IPA olut 6,2% 0,33 l",
+    "brand": "Lagunitas",
+    "price_eur": 3.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.52
+  },
+  {
+    "name": "Suomenlinnan Panimo Kealakekua Hazy IPA 6,5% 50cl tölkki",
+    "brand": "Suomenlinnan",
+    "price_eur": 5.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 9.7
+  },
+  {
+    "name": "Laitilan Kukko Double NEIPA 7,7% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.91,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.52
+  },
+  {
+    "name": "Panimoyhtiö Tuju Hoptinen Illuusio IPA",
+    "brand": "Panimoyhtiö",
+    "price_eur": 4.7,
+    "volume_ml": null,
+    "price_per_liter": 10.34
+  },
+  {
+    "name": "Mallassepät Citra & Mosaic NEIPA - NEIPA 6,4% - 33 cl",
+    "brand": "Mallassepät",
+    "price_eur": 3.89,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.79
+  },
+  {
+    "name": "Maku Brewing 5,5% 0.33l Auervaara IPA olut tlk",
+    "brand": "Maku",
+    "price_eur": 2.86,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.21
+  },
+  {
+    "name": "Malmgård Hazy IPA 5,5% olut 0,44l tölkki",
+    "brand": "Malmgård",
+    "price_eur": 3.5,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.61
+  },
+  {
+    "name": "Suomenlinnan Panimo Sparre American Pale Ale 5% 50cl tölkki",
+    "brand": "Suomenlinnan",
+    "price_eur": 3.96,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.62
+  },
+  {
+    "name": "Stallhagen Red Ale 5,5% olut 0,5l",
+    "brand": "Stallhagen",
+    "price_eur": 3.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.68
+  },
+  {
+    "name": "Koff Sour olut 4,2  til-% tölkki 0,5 L",
+    "brand": "Koff",
+    "price_eur": 3.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.82
+  },
+  {
+    "name": "Brooklyn Bel Air Sour olut 4,5 % tölkki 0,44L",
+    "brand": "Brooklyn",
+    "price_eur": 4.0,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.75
+  },
+  {
+    "name": "Marsalkka Tumma Lager 4,5% olut 0,5l tölkki",
+    "brand": "Marsalkka",
+    "price_eur": 2.59,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.88
+  },
+  {
+    "name": "Keisari Golden Pilsner 4,5% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 3.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.82
+  },
+  {
+    "name": "HIISI Gosebump Raspberry & Passionfruit Gose 5,5%",
+    "brand": "HIISI",
+    "price_eur": 4.55,
+    "volume_ml": null,
+    "price_per_liter": 13.48
+  },
+  {
+    "name": "CoolHead Brew GOSE 3.5% 0,44l",
+    "brand": "CoolHead",
+    "price_eur": 3.66,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.98
+  },
+  {
+    "name": "Suomenlinnan Panimo 50cl Höpken Pils 5% tölkki olut",
+    "brand": "Suomenlinnan",
+    "price_eur": 3.86,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.42
+  },
+  {
+    "name": "Pronto? Prego! 4,6%",
+    "brand": "Pronto?",
+    "price_eur": 4.79,
+    "volume_ml": null,
+    "price_per_liter": 10.55
+  },
+  {
+    "name": "6-pack Koff Stallion Lager olut 7,2 % tölkki 0,33 L",
+    "brand": "Koff",
+    "price_eur": 12.72,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.97
+  },
+  {
+    "name": "Takatalo & Tompuri Brewery Kaski Ruislager 5,0% 0,33L",
+    "brand": "Takatalo",
+    "price_eur": 3.56,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.48
+  },
+  {
+    "name": "Krombacher Weizen 5,3% 50cl",
+    "brand": "Krombacher",
+    "price_eur": 4.31,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.42
+  },
+  {
+    "name": "KASKI Mustasavu 0,33L 4,6%",
+    "brand": "KASKI",
+    "price_eur": 3.3,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.7
+  },
+  {
+    "name": "Stadin Panimo Oy Olutmestari Tyynimeri Lager 5,0% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 3.49,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.59
+  },
+  {
+    "name": "HIISI Päivä Bock 6,0%",
+    "brand": "HIISI",
+    "price_eur": 4.59,
+    "volume_ml": null,
+    "price_per_liter": 13.61
+  },
+  {
+    "name": "6 x Karjala olut 4,5% 0,5 l",
+    "brand": "x",
+    "price_eur": 16.8,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.3
+  },
+  {
+    "name": "Hailuodon Panimo Amerikan Amber Ale luomuolut 5,1% 0,33 l",
+    "brand": "Hailuodon",
+    "price_eur": 3.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.52
+  },
+  {
+    "name": "A. Le Coq Alkoholiton 0,0% olut 0,33 l tlk",
+    "brand": "A.",
+    "price_eur": 1.15,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.03
+  },
+  {
+    "name": "Kotimaista Vahva Lager 7,0% olut 0,5l tölkki",
+    "brand": "Kotimaista",
+    "price_eur": 2.9,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.5
+  },
+  {
+    "name": "Karhu Lager olut 5,3 % tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 1.91,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.33
+  },
+  {
+    "name": "A. Le Coq Premium 4,5% olut 0,568 l tlk",
+    "brand": "A.",
+    "price_eur": 3.21,
+    "volume_ml": 568.0,
+    "price_per_liter": 5.39
+  },
+  {
+    "name": "Budejovicky Budvar Original Czech lager 5% 0,5l oluttölkki",
+    "brand": "Budejovicky",
+    "price_eur": 3.44,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.58
+  },
+  {
+    "name": "Karhu Lager olut 5,3 til-% tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.37,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.44
+  },
+  {
+    "name": "24 x Sininen olut 3,5% 0,33 l",
+    "brand": "x",
+    "price_eur": 24.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 2.58
+  },
+  {
+    "name": "6xAlexander Export 5,2 % 0,33 l tlk",
+    "brand": "Export",
+    "price_eur": 9.96,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.58
+  },
+  {
+    "name": "Lapin Kulta Pure gluteeniton Luomuolut 4,5% 0,5 l",
+    "brand": "Lapin",
+    "price_eur": 3.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Karhu Juicy Lager olut 4,6 % tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 3.27,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.24
+  },
+  {
+    "name": "Tornion Panimo Original Lapland Lager 5,2% 0,44L",
+    "brand": "Tornion",
+    "price_eur": 3.59,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.82
+  },
+  {
+    "name": "8-pack Karhu Lager olut 4,6% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 13.92,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.82
+  },
+  {
+    "name": "Chang Classic Beer 5% 0,32l olutpullo",
+    "brand": "Chang",
+    "price_eur": 2.96,
+    "volume_ml": 320.0,
+    "price_per_liter": 8.67
+  },
+  {
+    "name": "24 x Heineken olut 5% 0,33 l",
+    "brand": "x",
+    "price_eur": 32.16,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.61
+  },
+  {
+    "name": "6 x Laitilan Kukko Lager 4,7 til-% 0,33L olut",
+    "brand": "x",
+    "price_eur": 10.14,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.67
+  },
+  {
+    "name": "12xSandels 5,3% olut 0,33 l tlk",
+    "brand": "5,3%",
+    "price_eur": 25.2,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.91
+  },
+  {
+    "name": "18 x Sandels 4,7 % olut 0,33 l tlk salkku",
+    "brand": "x",
+    "price_eur": 26.28,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.97
+  },
+  {
+    "name": "Koff Light Lager olut 3,5  til-% tölkki 0,5 L",
+    "brand": "Koff",
+    "price_eur": 2.36,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.42
+  },
+  {
+    "name": "Toppilan Helles olut 5,1% 0,5 l",
+    "brand": "Toppilan",
+    "price_eur": 3.57,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.84
+  },
+  {
+    "name": "6 x Lapin Kulta olut 5,2% 0,33 l",
+    "brand": "x",
+    "price_eur": 11.1,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.15
+  },
+  {
+    "name": "Mallaskoski Riverside Lager 5,0 -til%",
+    "brand": "Mallaskoski",
+    "price_eur": 2.19,
+    "volume_ml": null,
+    "price_per_liter": 4.64
+  },
+  {
+    "name": "Karhu Lager olut 4,6 til-% tölkki 0,568 L",
+    "brand": "Karhu",
+    "price_eur": 3.31,
+    "volume_ml": 568.0,
+    "price_per_liter": 5.56
+  },
+  {
+    "name": "Obolon Premium lager olut 5% 50cl tlk",
+    "brand": "Obolon",
+    "price_eur": 3.36,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.42
+  },
+  {
+    "name": "Sininen beer 3,5% 0,5 l",
+    "brand": "Sininen",
+    "price_eur": 2.26,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.22
+  },
+  {
+    "name": "Estrella Damm Barcelona 4,6% 0,5l oluttölkki",
+    "brand": "Estrella",
+    "price_eur": 2.79,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.28
+  },
+  {
+    "name": "6-pack Koff Lager olut 2,5 % tölkki 0,33 L",
+    "brand": "Koff",
+    "price_eur": 7.68,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.42
+  },
+  {
+    "name": "Maku Brewing Mosaic lager 4,5% 0,33l tölkki",
+    "brand": "Maku",
+    "price_eur": 2.56,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.3
+  },
+  {
+    "name": "6-pack Karhu Lager olut 5,3% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 13.2,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.21
+  },
+  {
+    "name": "Cervezas Victoria Málaga 4.8% 0,33l olutpullo",
+    "brand": "Cervezas",
+    "price_eur": 2.66,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.76
+  },
+  {
+    "name": "Suomenlinnan Panimo 50cl Chapman Lager 5% tölkki olut",
+    "brand": "Suomenlinnan",
+    "price_eur": 3.76,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.22
+  },
+  {
+    "name": "Miller Genuine Draft 4,7% lasipullo 33cl",
+    "brand": "Miller",
+    "price_eur": 2.6,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.58
+  },
+  {
+    "name": "Warsteiner Premium Verum 4,7% olut 0,5 l tlk",
+    "brand": "Warsteiner",
+    "price_eur": 3.11,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.92
+  },
+  {
+    "name": "Stadin Panimo Oy Stadin Mosaical Lager 5,3% 0,44l",
+    "brand": "Stadin",
+    "price_eur": 3.55,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.73
+  },
+  {
+    "name": "Tornion Panimo Arctic North Lager gluteeniton 5,5% 0,44L",
+    "brand": "Tornion",
+    "price_eur": 3.95,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.64
+  },
+  {
+    "name": "Stella Artois olut 5% 0,33l",
+    "brand": "Stella",
+    "price_eur": 2.9,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.48
+  },
+  {
+    "name": "HOFBRÄU ORIGINAL LAGER 50cl plo 5.1%",
+    "brand": "HOFBRÄU",
+    "price_eur": 4.6,
+    "volume_ml": 500.0,
+    "price_per_liter": 9.0
+  },
+  {
+    "name": "Karhu Lager olut 2,8 til-% tölkki 0,5 L",
+    "brand": "Karhu",
+    "price_eur": 2.26,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.22
+  },
+  {
+    "name": "6 x OLVI Ykkönen 2,7 % olut 0,33 l tlk",
+    "brand": "x",
+    "price_eur": 9.06,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.12
+  },
+  {
+    "name": "Hailuodon panimo Laakeri luomuolut 4,3% 0,75 l",
+    "brand": "Hailuodon",
+    "price_eur": 8.66,
+    "volume_ml": 750.0,
+    "price_per_liter": 11.41
+  },
+  {
+    "name": "Laitilan Kukko Lager 4,7 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.01,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.72
+  },
+  {
+    "name": "Saimaa St Michel Lager 4,2% olut 0,5l tölkki",
+    "brand": "Saimaa",
+    "price_eur": 2.7,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.1
+  },
+  {
+    "name": "Mallaskoski Kuohu Suomi Lager 5,0 til-% 44cl",
+    "brand": "Mallaskoski",
+    "price_eur": 3.39,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.36
+  },
+  {
+    "name": "6-pack 1664 Lager olut 5% tölkki 0,33 L",
+    "brand": "Lager",
+    "price_eur": 16.14,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.7
+  },
+  {
+    "name": "6-pack Koff Light Lager olut 3,5 % tölkki 0,33 L",
+    "brand": "Koff",
+    "price_eur": 9.18,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.18
+  },
+  {
+    "name": "FAT LIZARD KIVIMIES LAGER 0,44L 5%",
+    "brand": "FAT",
+    "price_eur": 4.0,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.75
+  },
+  {
+    "name": "Bernard Bohemian lager olut 4,9% KLPKV 0,5l",
+    "brand": "Bernard",
+    "price_eur": 4.31,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.42
+  },
+  {
+    "name": "Tuju Pumpattava Barbaari 0,44l tlk",
+    "brand": "Tuju",
+    "price_eur": 4.7,
+    "volume_ml": 440.0,
+    "price_per_liter": 10.34
+  },
+  {
+    "name": "Maku Brewing 5,1 % 0.33l Helles olut tlk",
+    "brand": "Maku",
+    "price_eur": 2.6,
+    "volume_ml": 330.0,
+    "price_per_liter": 7.42
+  },
+  {
+    "name": "Karhu Alkoholiton Lager olut 0,0% tölkki 0,33 L",
+    "brand": "Karhu",
+    "price_eur": 1.38,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.73
+  },
+  {
+    "name": "Bavaria Wit 0,0% 50cl tlk",
+    "brand": "Bavaria",
+    "price_eur": 1.88,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.46
+  },
+  {
+    "name": "San Miguel 0,0 % 330 ml plo alkoholiton olut",
+    "brand": "San",
+    "price_eur": 1.49,
+    "volume_ml": 330.0,
+    "price_per_liter": 4.21
+  },
+  {
+    "name": "Guinness alkoholiton olut 0,0% 0,44l",
+    "brand": "Guinness",
+    "price_eur": 3.18,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.89
+  },
+  {
+    "name": "A. Le Coq 0,0 % olut 0,5 l tlk",
+    "brand": "A.",
+    "price_eur": 1.64,
+    "volume_ml": 500.0,
+    "price_per_liter": 2.98
+  },
+  {
+    "name": "Mikkeller Drink'In the Sun Non-alc Wheat Ale 0,3% 0,33l alkoholiton oluttölkki",
+    "brand": "Mikkeller",
+    "price_eur": 2.18,
+    "volume_ml": 330.0,
+    "price_per_liter": 6.15
+  },
+  {
+    "name": "Obolon alkoholiton olut 0,4%",
+    "brand": "Obolon",
+    "price_eur": 1.98,
+    "volume_ml": null,
+    "price_per_liter": 3.66
+  },
+  {
+    "name": "Krombacher Pils Non-Alcoholic 0,0% 33cl",
+    "brand": "Krombacher",
+    "price_eur": 1.94,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.58
+  },
+  {
+    "name": "1664 Blanc olut 5 til-% lasipullo 0,33 L",
+    "brand": "Blanc",
+    "price_eur": 3.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.79
+  },
+  {
+    "name": "Tuoppi Kotikalja gluteeniton 1,5l",
+    "brand": "Tuoppi",
+    "price_eur": 5.33,
+    "volume_ml": 1500.0,
+    "price_per_liter": 3.29
+  },
+  {
+    "name": "OLVI Aussie XPA 5,0 % 0,5 l tlk",
+    "brand": "OLVI",
+    "price_eur": 3.45,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.6
+  },
+  {
+    "name": "Kotimaista vehnäolut 4,7% 0,5L",
+    "brand": "Kotimaista",
+    "price_eur": 2.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.68
+  },
+  {
+    "name": "Laitilan Kukko Strong Bitter 6,0 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.59,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.88
+  },
+  {
+    "name": "Lahden Erikois Twist Citrus Wheat olut 5% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.49,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.68
+  },
+  {
+    "name": "Keisari Strong Neipa 6,5 til-% 0,5L",
+    "brand": "Keisari",
+    "price_eur": 3.75,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.2
+  },
+  {
+    "name": "Fat Lizard Fat Lite Micro NEIPA 2,8% 0,44l tlk",
+    "brand": "Fat",
+    "price_eur": 2.85,
+    "volume_ml": 440.0,
+    "price_per_liter": 6.14
+  },
+  {
+    "name": "Fat Lizard Conan Juice 6,5% 0,44l tlk",
+    "brand": "Fat",
+    "price_eur": 4.9,
+    "volume_ml": 440.0,
+    "price_per_liter": 10.8
+  },
+  {
+    "name": "Laitilan Kukko Australian Pale Ale 5,6 til-% 0,5L olut",
+    "brand": "Laitilan",
+    "price_eur": 3.31,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.32
+  },
+  {
+    "name": "Lahden Erikois Session APA olut 3,3% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 2.76,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.22
+  },
+  {
+    "name": "To Öl SOVS Juicy IPA 6% 0,44l oluttölkki",
+    "brand": "To",
+    "price_eur": 3.8,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.3
+  },
+  {
+    "name": "Lahden Erikois IPA olut 4,5% 0,5 l",
+    "brand": "Lahden",
+    "price_eur": 3.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Fat Lizard 0,44l Track Day Session IPA olut 4,9% gluteeniton",
+    "brand": "Fat",
+    "price_eur": 4.4,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.66
+  },
+  {
+    "name": "Mufloni New Zeeland Hazy  IPA 5,5% 0,44 l tölkki",
+    "brand": "Mufloni",
+    "price_eur": 3.96,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.66
+  },
+  {
+    "name": "Brooklyn Pulp Art olut 6% tölkki 0,50L",
+    "brand": "Brooklyn",
+    "price_eur": 4.31,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.32
+  },
+  {
+    "name": "FAT LIZARD Splitty Westy West Coast DIPA 8 %",
+    "brand": "FAT",
+    "price_eur": 5.3,
+    "volume_ml": null,
+    "price_per_liter": 11.7
+  },
+  {
+    "name": "FAT LIZARD 101 California Pale Ale 5,8% 0,44 tlk",
+    "brand": "FAT",
+    "price_eur": 3.9,
+    "volume_ml": null,
+    "price_per_liter": 8.52
+  },
+  {
+    "name": "FAT LIZARD 51 Roadkill IPA 6,5% 0,44l tlk",
+    "brand": "FAT",
+    "price_eur": 4.76,
+    "volume_ml": 440.0,
+    "price_per_liter": 10.48
+  },
+  {
+    "name": "Tornion Panimo Arctic NEIPA 5,5% 0.44L",
+    "brand": "Tornion",
+    "price_eur": 3.95,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.64
+  },
+  {
+    "name": "CoolHead Juiciness Hazy IPA 0,44L tlk 6,5%",
+    "brand": "CoolHead",
+    "price_eur": 5.3,
+    "volume_ml": 440.0,
+    "price_per_liter": 11.7
+  },
+  {
+    "name": "Lahden Erikois NEDIPA olut 7,8% 0,33 l",
+    "brand": "Lahden",
+    "price_eur": 3.47,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.06
+  },
+  {
+    "name": "La Trappe Dubbel 7% 33cl",
+    "brand": "La",
+    "price_eur": 4.11,
+    "volume_ml": 330.0,
+    "price_per_liter": 12.15
+  },
+  {
+    "name": "Endless Fade 7,3% NEIPA",
+    "brand": "Endless",
+    "price_eur": 5.74,
+    "volume_ml": null,
+    "price_per_liter": 12.7
+  },
+  {
+    "name": "CoolHead Brew Nova West Coast IPA 6,5%",
+    "brand": "CoolHead",
+    "price_eur": 5.36,
+    "volume_ml": null,
+    "price_per_liter": 11.84
+  },
+  {
+    "name": "Malmgård ESB 5,6% 0,44L TLK",
+    "brand": "Malmgård",
+    "price_eur": 3.4,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.39
+  },
+  {
+    "name": "La Trappe Blond 6,5% 33cl",
+    "brand": "La",
+    "price_eur": 3.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 11.21
+  },
+  {
+    "name": "Shepherd Neame Spitfire Amber Ale 4,2% 50cl plo",
+    "brand": "Shepherd",
+    "price_eur": 4.06,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.92
+  },
+  {
+    "name": "Hazy Uncle New England IPA 5,5% 0,44 L TLK",
+    "brand": "Hazy",
+    "price_eur": 4.75,
+    "volume_ml": 440.0,
+    "price_per_liter": 10.45
+  },
+  {
+    "name": "Mallaskoski Hazy Horizon Neipa 5,5% 44cl tlk",
+    "brand": "Mallaskoski",
+    "price_eur": 3.69,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.05
+  },
+  {
+    "name": "Malmgård Amber Ale 4,9% olut 0,44l tölkki",
+    "brand": "Malmgård",
+    "price_eur": 3.5,
+    "volume_ml": 440.0,
+    "price_per_liter": 7.61
+  },
+  {
+    "name": "Maku Brewing Nektari NEIPA 6,2% olut 0,33l tölkki",
+    "brand": "Maku",
+    "price_eur": 3.46,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.03
+  },
+  {
+    "name": "BrewDog Wingman Session IPA 4,3% 0,44l tölkki",
+    "brand": "BrewDog",
+    "price_eur": 3.6,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.18
+  },
+  {
+    "name": "Mikkeller Hop Shop Hazy IPA\t4,9% 0,33l oluttölkki",
+    "brand": "Mikkeller",
+    "price_eur": 3.26,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.42
+  },
+  {
+    "name": "Chimay Red 7.0 % 33cl olut",
+    "brand": "Chimay",
+    "price_eur": 4.19,
+    "volume_ml": 330.0,
+    "price_per_liter": 12.39
+  },
+  {
+    "name": "Sierra Nevada Pale Ale 5,6 % 35,5 cl btl",
+    "brand": "Sierra",
+    "price_eur": 3.9,
+    "volume_ml": 355.0,
+    "price_per_liter": 10.7
+  },
+  {
+    "name": "Maku Brewing Hehku Neipa 5,5% 0.33l olut tölkki",
+    "brand": "Maku",
+    "price_eur": 3.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.64
+  },
+  {
+    "name": "Mufloni CCCCCIPA 0,44 l tölkki alkoholi 7%",
+    "brand": "Mufloni",
+    "price_eur": 4.2,
+    "volume_ml": 440.0,
+    "price_per_liter": 9.2
+  },
+  {
+    "name": "Maku Brewing 7.3% 0.33l IPA olut tlk",
+    "brand": "Maku",
+    "price_eur": 3.36,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.73
+  },
+  {
+    "name": "Tuoppi Kotikalja mallasjuomauute 3x35g",
+    "brand": "Tuoppi",
+    "price_eur": 2.04,
+    "volume_ml": null,
+    "price_per_liter": 19.43
+  },
+  {
+    "name": "Keisari Amber olut 4,5 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 2.5,
+    "volume_ml": 500.0,
+    "price_per_liter": 4.7
+  },
+  {
+    "name": "Ginger Joe 4% 33cl juomasekoitus",
+    "brand": "Ginger",
+    "price_eur": 3.35,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.85
+  },
+  {
+    "name": "RPS Scissors SOUR 4,8%",
+    "brand": "RPS",
+    "price_eur": 2.9,
+    "volume_ml": null,
+    "price_per_liter": 6.25
+  },
+  {
+    "name": "Muteman Ginger beer 4,0 % 0,33 l klp",
+    "brand": "Muteman",
+    "price_eur": 3.26,
+    "volume_ml": 330.0,
+    "price_per_liter": 9.58
+  },
+  {
+    "name": "Velkopopovicky Kozel Dark Lager 3,8 til-% 50cl tlk",
+    "brand": "Velkopopovicky",
+    "price_eur": 3.0,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.7
+  },
+  {
+    "name": "Laitilan Kukko Vahva Pils 5,5 til-% 0,33L olut",
+    "brand": "Laitilan",
+    "price_eur": 1.8,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.0
+  },
+  {
+    "name": "Keisari Stout 5,5 til-% 0,5l",
+    "brand": "Keisari",
+    "price_eur": 3.1,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.9
+  },
+  {
+    "name": "CoolHead Salmiac Licorice Blackcurrant Sour 5,0% 0,44l tlk",
+    "brand": "CoolHead",
+    "price_eur": 4.99,
+    "volume_ml": 440.0,
+    "price_per_liter": 11.0
+  },
+  {
+    "name": "Aura Tumma olut 5,2% 0,5 l",
+    "brand": "Aura",
+    "price_eur": 3.41,
+    "volume_ml": 500.0,
+    "price_per_liter": 6.52
+  },
+  {
+    "name": "RPS Tuttifrutti Candy Sour 5,5% 0,44l TLK",
+    "brand": "RPS",
+    "price_eur": 4.06,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.89
+  },
+  {
+    "name": "Paulaner Salvator doppelbock 7,9% 0,33l olutpullo",
+    "brand": "Paulaner",
+    "price_eur": 3.72,
+    "volume_ml": 330.0,
+    "price_per_liter": 10.97
+  },
+  {
+    "name": "St-Louis Kriek Lambic 4% 25cl",
+    "brand": "St-Louis",
+    "price_eur": 3.0,
+    "volume_ml": 250.0,
+    "price_per_liter": 11.6
+  },
+  {
+    "name": "Fuller's Black Cab Stout 4,5 til-% 50cl plo",
+    "brand": "Fuller's",
+    "price_eur": 4.56,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.92
+  },
+  {
+    "name": "A. Le Coq Porter 6,5% 20x50cl plo",
+    "brand": "A.",
+    "price_eur": 3.67,
+    "volume_ml": 500.0,
+    "price_per_liter": 7.14
+  },
+  {
+    "name": "Belhaven Scottish Stout 7% 50cl",
+    "brand": "Belhaven",
+    "price_eur": 5.47,
+    "volume_ml": 500.0,
+    "price_per_liter": 10.74
+  },
+  {
+    "name": "Pilsner Urquell 4,4% 6x33cl tlk",
+    "brand": "Pilsner",
+    "price_eur": 12.0,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.61
+  },
+  {
+    "name": "Bonne Kotikalja mallasuute 0,5L",
+    "brand": "Bonne",
+    "price_eur": 1.94,
+    "volume_ml": 500.0,
+    "price_per_liter": 3.88
+  },
+  {
+    "name": "Berliner Kindl Jubiläums Pilsener 0,5 l olut tlk",
+    "brand": "Berliner",
+    "price_eur": 2.99,
+    "volume_ml": 500.0,
+    "price_per_liter": 5.68
+  },
+  {
+    "name": "Shepherd Neame Double Stout 5,2% 50 cl",
+    "brand": "Shepherd",
+    "price_eur": 4.91,
+    "volume_ml": 500.0,
+    "price_per_liter": 9.62
+  },
+  {
+    "name": "Lapin Kulta Northern Lite  olut 4% 0,33 l",
+    "brand": "Lapin",
+    "price_eur": 1.89,
+    "volume_ml": 330.0,
+    "price_per_liter": 5.27
+  },
+  {
+    "name": "12 x Aura olut 4,5% 0,33 l",
+    "brand": "x",
+    "price_eur": 15.96,
+    "volume_ml": 330.0,
+    "price_per_liter": 3.58
+  },
+  {
+    "name": "Tired Uncle Brewing Co El Hefe-weizen olut 0,44L tlk",
+    "brand": "Tired",
+    "price_eur": 3.95,
+    "volume_ml": 440.0,
+    "price_per_liter": 8.98
+  },
+  {
+    "name": "Stallhagen Paradis Tropical IPA 5,2% olut 0,5l",
+    "brand": "Stallhagen",
+    "price_eur": 4.35,
+    "volume_ml": 500.0,
+    "price_per_liter": 8.4
+  },
+  {
+    "name": "Malmgård Pääsiäisolut 5,5% olut 0,33l pullo",
+    "brand": "Malmgård",
+    "price_eur": 2.99,
+    "volume_ml": 330.0,
+    "price_per_liter": 8.76
+  }
+]
